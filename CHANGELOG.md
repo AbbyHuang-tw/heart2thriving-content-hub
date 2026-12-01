@@ -16,6 +16,8 @@
 
 ## 2026-12-01
 
+- [erpmaster] 新文章｜SAP 封鎖外部 AI 代理？讀完條文：門沒鎖，是改走指定入口｜新戰場「外部 AI 進 ERP」第一篇：對照 SAP API 政策原文與官方 FAQ，整理第三方 AI 代理接 SAP 的三個指定入口、尚未報價的項目與 Digital Access 計費，附三色盤點清單（https://erpmaster.tw/sap-api-policy-third-party-ai-agents/）
+- [企劃] 規劃｜erpmaster 新增戰場十「外部 AI 進 ERP」｜規劃 1 篇 pillar 加數篇 spoke，docs/02 的分類與戰場對照表同步更新，erpmaster 篇數 84→85
 - [軟體選] 頁面｜新收錄 i-TEC ERP（台貿科技）｜ERP 品類新增產品頁，28 項功能矩陣依官網逐頁查證建檔，價格為詢價制（https://softpick.com.tw/product/itec-erp）
 
 ## 2026-11-30
