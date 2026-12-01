@@ -14,6 +14,10 @@
 
 ---
 
+## 2026-12-01
+
+- [軟體選] 頁面｜新收錄 i-TEC ERP（台貿科技）｜ERP 品類新增產品頁，28 項功能矩陣依官網逐頁查證建檔，價格為詢價制（https://softpick.com.tw/product/itec-erp）
+
 ## 2026-11-30
 
 - [軟體選] 修訂｜客立樂美業頁「多來源總和評語」營運主體更正｜評語第一段由「曜比科技推出」改為「資廚（iCHEF）旗下」，與 11-27 的營運公司更正一致（https://softpick.com.tw/product/qlieer-beauty）
