@@ -21,6 +21,7 @@
 - [企劃] 結構｜docs/02 戰場十對照表更新｜pillar 上線，erpmaster 篇數 85→86，AI 分類 10→11
 - [軟體選] 頁面｜新收錄山葵組客製化進銷存／ERP｜ERP 品類新增客製開發商產品頁，比照既有客製開發商不建功能矩陣，官網公開價格區間 10～100 萬（https://softpick.com.tw/product/wasateam-erp）
 - [軟體選] 頁面｜新收錄山葵組客製化電子簽核｜協作品類（流程簽核）新增客製開發商產品頁，不建功能矩陣，官網公開價格區間 10～60 萬（https://softpick.com.tw/product/wasateam-approval）
+- [軟體選] 頁面｜新收錄逐途 POS｜餐飲 POS 品類第 13 家進入功能比較矩陣，29 項依官網逐頁查證，四級公開月費 NT$699～1,600（https://softpick.com.tw/product/zutupos）
 
 ## 2026-12-01
 
