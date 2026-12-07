@@ -6,7 +6,7 @@
 圖例：✅ 已上線　🟡 進行中　⬜ 規劃中
 
 ```
-erpmaster.tw（85 篇）
+erpmaster.tw（86 篇）
 ├── 買 ERP 的生命週期
 │   ├── ✅ 在買之前：ERP 選擇（19）
 │   ├── ✅ 買了以後：ERP 導入（11）
@@ -19,14 +19,14 @@ erpmaster.tw（85 篇）
 ├── 系統邊界
 │   └── ✅ 外圍系統設計（9）
 ├── 新興議題
-│   └── ✅ ERP 與內控的 AI 挑戰（10）
+│   └── ✅ ERP 與內控的 AI 挑戰（11）
 ├── ✅ 精選文章（6 篇 pillar）
 └── 分發與工具
     ├── ✅ FB 短文重寫
     └── ✅ erp-article 工作流＋WordPress 自動發佈管線
 ```
 
-> 分類數字是 WordPress 的分類計數。一篇文章可以掛在多個分類，所以各分類加總會大於 85。
+> 分類數字是 WordPress 的分類計數。一篇文章可以掛在多個分類，所以各分類加總會大於 86。
 
 ---
 
@@ -148,7 +148,7 @@ erpmaster.tw（85 篇）
   - MES 與 ERP 的邊界
   - 〈Copilot 開始替你的 Power BI 說話了〉
 
-### 9. ERP 與內控的 AI 挑戰（10）
+### 9. ERP 與內控的 AI 挑戰（11）
 
 - **AI 代理治理系列**：
   - 駕照制度（L1–L3）
@@ -162,6 +162,7 @@ erpmaster.tw（85 篇）
   - Oracle Fusion Claw
   - 兩者治理架構比較
 - **外部 AI 進 ERP**：
+  - Pillar：〈外部 AI 進 ERP 完全指南〉（六套系統的進門五問）
   - SAP API 政策與第三方 AI 代理
 
 ## 三、戰場（cluster）對照
@@ -179,7 +180,7 @@ erpmaster.tw（85 篇）
 | 戰場七：ERP 的衛星系統 | 衛星系統完全指南 | ✅ 5 篇＋MES 舊文；⬜ 電子發票篇 |
 | 戰場八：ERP 再開發治理 | — | ⬜ 只有規劃書 |
 | 戰場九：上市櫃資安合規與 ITGC | 資安合規完全指南 | ✅ 11 篇全數上線（含原戰場六併入的 5 篇） |
-| 戰場十：外部 AI 進 ERP | 外部 AI 進 ERP 完全指南（未寫） | ✅ 1 篇（SAP API 政策）；⬜ pillar、存取控制、MCP 白話版、Odoo 20 MCP |
+| 戰場十：外部 AI 進 ERP | 外部 AI 進 ERP 完全指南 | ✅ 2 篇（pillar、SAP API 政策）；⬜ 存取控制、MCP 白話版、Odoo 20 MCP |
 | Unknown Knowns 單篇旗艦 | — | ✅ 4 篇（二代接班、流程負債、月結時效、M&A） |
 | 九大循環系列 | IPO 前的九大循環 | ✅ 8 篇 |
 | 單篇 | — | ✅ Odoo 選型、內控 Template、Power BI × Copilot |
