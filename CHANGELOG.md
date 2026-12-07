@@ -20,6 +20,9 @@
 - [erpmaster] 修訂｜7 篇舊文補上站內連結｜SAP API 政策篇、AI 代理的內控框架、NetSuite vs Oracle Fusion、Odoo 選型篇連到新 pillar；SAP 授權費、SAP × NVIDIA OpenShell、三大 ERP 五支柱比較連到 SAP API 政策篇。SAP 授權費篇的 Digital Access 清單新增「AI 代理」一項
 - [erpmaster] 修訂｜外部 AI 進 ERP 完全指南｜依原廠文件更新三處：Business Central 的逐次工具呼叫遙測（v28.0 以上）、NetSuite 異動紀錄的 AI Used 欄（分階段釋出）、Dynamics 365 財務營運版外部客戶端對應使用者的官方範例；比較表與第二、四問同步（https://erpmaster.tw/external-ai-erp-access-guide/）
 - [企劃] 結構｜docs/02 戰場十對照表更新｜pillar 上線，erpmaster 篇數 85→86，AI 分類 10→11
+- [erpmaster] 新文章｜外部代理的存取控制：每一次工具呼叫都要答得出的三個問題（2026）｜戰場十第 3 篇：把外部 AI 經 MCP 連進 ERP 的每一次工具呼叫拆成三問（記在誰的帳上、能不能寫入、事後查不查得到），附四套 ERP 對照表與稽核抽查清單（https://erpmaster.tw/external-ai-agent-access-control/）
+- [erpmaster] 修訂｜4 篇舊文補上站內連結｜外部 AI 進 ERP 完全指南、ITGC 四塊縱深、代理鏈 SoD、AI 的核決權限表連到存取控制篇
+- [企劃] 結構｜docs/02 戰場十對照表更新｜存取控制篇上線，erpmaster 篇數 86→87，AI 分類 11→12
 - [軟體選] 頁面｜新收錄山葵組客製化進銷存／ERP｜ERP 品類新增客製開發商產品頁，比照既有客製開發商不建功能矩陣，官網公開價格區間 10～100 萬（https://softpick.com.tw/product/wasateam-erp）
 - [軟體選] 頁面｜新收錄山葵組客製化電子簽核｜協作品類（流程簽核）新增客製開發商產品頁，不建功能矩陣，官網公開價格區間 10～60 萬（https://softpick.com.tw/product/wasateam-approval）
 - [軟體選] 頁面｜新收錄逐途 POS｜餐飲 POS 品類第 13 家進入功能比較矩陣，29 項依官網逐頁查證，四級公開月費 NT$699～1,600（https://softpick.com.tw/product/zutupos）
