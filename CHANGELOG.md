@@ -19,6 +19,8 @@
 - [erpmaster] 新文章｜外部 AI 進 ERP 完全指南：SAP、Oracle、Microsoft、NetSuite、Odoo 各開了哪扇門（2026）｜戰場十 pillar：用「進門五問」（入口、身分、權限、紀錄、費用）比較六套 ERP 對 ChatGPT、Claude 這類外部 AI 的官方做法，附比較表與會計師會問的四題（https://erpmaster.tw/external-ai-erp-access-guide/）
 - [erpmaster] 修訂｜7 篇舊文補上站內連結｜SAP API 政策篇、AI 代理的內控框架、NetSuite vs Oracle Fusion、Odoo 選型篇連到新 pillar；SAP 授權費、SAP × NVIDIA OpenShell、三大 ERP 五支柱比較連到 SAP API 政策篇。SAP 授權費篇的 Digital Access 清單新增「AI 代理」一項
 - [企劃] 結構｜docs/02 戰場十對照表更新｜pillar 上線，erpmaster 篇數 85→86，AI 分類 10→11
+- [軟體選] 頁面｜新收錄山葵組客製化進銷存／ERP｜ERP 品類新增客製開發商產品頁，比照既有客製開發商不建功能矩陣，官網公開價格區間 10～100 萬（https://softpick.com.tw/product/wasateam-erp）
+- [軟體選] 頁面｜新收錄山葵組客製化電子簽核｜協作品類（流程簽核）新增客製開發商產品頁，不建功能矩陣，官網公開價格區間 10～60 萬（https://softpick.com.tw/product/wasateam-approval）
 
 ## 2026-12-01
 
