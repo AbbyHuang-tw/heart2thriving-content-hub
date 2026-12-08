@@ -14,6 +14,10 @@
 
 ---
 
+## 2026-12-08
+
+- [軟體選] 頁面｜新收錄 Labspace SMS｜CRM 品類新增企業簡訊平台（比照 EVERY8D、三竹），28 項依官網逐頁查證；公開價每則 NT$1、儲值送 5～10%，產品頁註明送出即計費、非送達計費（https://softpick.com.tw/product/labspace-sms）
+
 ## 2026-12-07
 
 - [erpmaster] 新文章｜外部 AI 進 ERP 完全指南：SAP、Oracle、Microsoft、NetSuite、Odoo 各開了哪扇門（2026）｜戰場十 pillar：用「進門五問」（入口、身分、權限、紀錄、費用）比較六套 ERP 對 ChatGPT、Claude 這類外部 AI 的官方做法，附比較表與會計師會問的四題（https://erpmaster.tw/external-ai-erp-access-guide/）
