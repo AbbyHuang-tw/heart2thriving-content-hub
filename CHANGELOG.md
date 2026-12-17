@@ -16,6 +16,7 @@
 
 ## 2026-12-17
 
+- [軟體選] 修訂｜電子發票其他攻略文加入鯨躍｜B2B 存證與交換、電商電子發票兩篇由 6 家擴為 7 家（鯨躍 ERP／POS 串接標配、B2B 存證部分、交換官網查無、轉單部分）；汎宇評估加同為詢價制的鯨躍對照；易發票評估與兩篇比較文的家數同步（https://softpick.com.tw/guide/b2b-einvoice-exchange）
 - [軟體選] 修訂｜製造業 ERP 功能總表加入數碼一號 ERP｜33 → 34 套；BOM 部分支援、成本計算標配，MRP、工單、報工官網查無，文中註明它是買賣業 ERP 而非製造 ERP（https://softpick.com.tw/guide/erp-for-manufacturing）
 - [軟體選] 修訂｜製造業 ERP 功能總表加入 i-TEC ERP｜32 → 33 套；i-TEC 製造五欄（BOM、MRP、排程工單、報工、成本）全標配、台灣電子發票標配、薪資勞健保加購，並新增「出口導向的製造與工貿公司」情境（https://softpick.com.tw/guide/erp-for-manufacturing）
 - [軟體選] 修訂｜ERP 總覽文補 i-TEC、山葵組；電子發票兩篇加入鯨躍｜ERP 價格總覽（34 → 36 套）、雲端或地端、進銷存還是 ERP 加入 i-TEC ERP 與山葵組客製 ERP，鼎新產品線名次順延並修正「T100 唯一滿分本土產品」（i-TEC 同為 28/28）；電子發票費用總覽與選購指南加入鯨躍電子發票加值中心（13/15，詢價制），七家改八家（https://softpick.com.tw/guide/einvoice-buying-guide）
