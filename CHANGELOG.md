@@ -14,6 +14,11 @@
 
 ---
 
+## 2026-12-18
+
+- [軟體選] 修訂｜餐飲 POS 推薦榜與價格總覽加入酷波 POS、逐途 POS｜11 → 13 家；酷波 25/29 項可查排第 4、逐途 22/29 排第 5；推薦榜補兩家點評並註明透明度不看市占與營運年資，價格總覽補未稅／含稅與繳法差異（https://softpick.com.tw/guide/best-restaurant-pos-2026、https://softpick.com.tw/guide/restaurant-pos-pricing-2026）
+- [軟體選] 頁面｜收錄酷波 POS（餐飲 POS）｜官網逐頁查證建檔，29 項功能矩陣 25 項可查、三級公開月費（未稅）；官網自承沒有 foodpanda 串接與同桌分開付款（https://softpick.com.tw/product/coolbowl-pos）
+
 ## 2026-12-17
 
 - [軟體選] 修訂｜B2B 與電商電子發票兩篇加入數碼動量電子發票｜7 → 8 家；B2B 存證標配、交換官網查無，API 與 ERP 串接部分；電商篇補公開價格、500 張與上千張的張數試算、字軌代辦費用與低用量情境（https://softpick.com.tw/guide/ecommerce-einvoice）
