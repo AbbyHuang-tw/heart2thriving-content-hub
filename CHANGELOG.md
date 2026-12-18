@@ -18,6 +18,7 @@
 
 - [軟體選] 結構｜贊助報表加每月成效與一鍵複製月報｜營運後台的贊助版位報表新增按日曆月的顯示、點擊、點擊率，每個月可一鍵複製整理好的月報文字寄給贊助廠商；目前尚無贊助，前台無變化（https://softpick.com.tw/admin/sponsors）
 - [軟體選] 修訂｜編輯政策頁聯絡信箱更換｜「發現錯誤？」段落的回報信箱改為公司信箱（https://softpick.com.tw/about/editorial）
+- [軟體選] 修訂｜隱私權政策與使用條款聯絡信箱更換｜兩頁的聯絡信箱同步改為公司信箱（https://softpick.com.tw/about/privacy、https://softpick.com.tw/about/terms）
 - [軟體選] 修訂｜飛騰雲助理免費試用改為 30 天｜依官網公告（雲助理自 2024-11-01 起免費試用由 60 天改為 30 天）並複查雲助理方案頁，產品檔案與 5 篇人資文章（評估文、人資推薦榜、價格總覽、選購指南、排班系統）不再並列兩種寫法，FAQ 與限制同步改寫並補上公告來源（https://softpick.com.tw/guide/scshr-review）
 - [軟體選] 修訂｜餐飲 POS 推薦榜與價格總覽加入酷波 POS、逐途 POS｜11 → 13 家；酷波 25/29 項可查排第 4、逐途 22/29 排第 5；推薦榜補兩家點評並註明透明度不看市占與營運年資，價格總覽補未稅／含稅與繳法差異（https://softpick.com.tw/guide/best-restaurant-pos-2026、https://softpick.com.tw/guide/restaurant-pos-pricing-2026）
 - [軟體選] 頁面｜收錄酷波 POS（餐飲 POS）｜官網逐頁查證建檔，29 項功能矩陣 25 項可查、三級公開月費（未稅）；官網自承沒有 foodpanda 串接與同桌分開付款（https://softpick.com.tw/product/coolbowl-pos）
