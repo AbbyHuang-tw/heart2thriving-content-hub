@@ -16,6 +16,12 @@
 
 ## 2026-12-22
 
+- [軟體選] 結構｜電子簽核與電子簽章拆成獨立品類（20 家）｜從「協作與垂直應用」拆出，28 項新矩陣逐頁查證官網；新收華苓 Agentflow、鼎新 EasyFlow、昕力 digiFlexis、蒙恬好好簽、雲想 SelfieSign、臺網 TWES、DocuSign、Adobe Acrobat Sign；富士軟片改經銷整合商定位、PowerFlow 更名 PowerBPM；舊的跨品類比較頁 301 到新品類頁（https://softpick.com.tw/category/e-approval）
+- [軟體選] 修訂｜電子簽核推薦、電子簽章、UOF vs FlowMaster、Ragic 評價四篇依新查證改寫｜更正 FlowMaster 雲端與 SSO 非標配、Vital BizForm 有公開價、點點簽新價格；協作總覽文移出簽核段（https://softpick.com.tw/guide/eform-approval-bpm）
+- [軟體選] 結構｜新品類 AI 會議記錄 12 家（https://softpick.com.tw/category/ai-meeting-notes）
+- [軟體選] 結構｜新品類餐廳訂位與候位：主收 8 家、跨收 5 家 POS 訂位模組，inline 完整評語同步上線（https://softpick.com.tw/category/restaurant-booking）
+- [軟體選] 結構｜新品類碳盤查與 ESG 管理軟體第一批 14 家（https://softpick.com.tw/category/carbon-esg）
+- [軟體選] 結構｜新品類製造業 MES：主收 15 家、列名 13 家、跨收 3 家（https://softpick.com.tw/category/mes）
 - [軟體選] 規劃｜SEO 工具、LINE 官方帳號工具兩品類 12 篇攻略文排程發布｜每天台北 08:00 自動發 2 篇、SEO 先：12/23 SEO 工具推薦榜＋價格總覽、12/24 選購指南＋Ahrefs vs Semrush、12/25 網站速度檢測＋關鍵字排名追蹤、12/26 LINE 工具推薦榜＋價格總覽、12/27 選購指南＋MAAC vs Omnichat、12/28 LINE 點餐外掛＋聊天機器人比較（https://softpick.com.tw/category/seo-tools、https://softpick.com.tw/category/line-oa）
 - [軟體選] 新評語｜OmniSegment CDP 站外討論查找紀錄｜公開使用心得不足以整理成評語，改為逐條列出查到的 11 則提及，並標明來源身分（廠商員工、附折扣碼的推廣文、同業、疑似業務），附怎麼解讀與詢價時該問的事（https://softpick.com.tw/product/omnisegment）
 - [軟體選] 新文章｜收錄 OmniSegment CDP（beBit TECH 微拓科技）｜電商與零售 OMO 的顧客數據平台加行銷自動化，28 項功能官網可查 19 項；三個方案依會員數分 2 萬、10 萬、20 萬級距，全部詢價；公司依經濟部登記查證，LINE 技術夥伴名單查無（https://softpick.com.tw/product/omnisegment）
