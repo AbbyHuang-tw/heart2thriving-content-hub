@@ -16,6 +16,7 @@
 
 ## 2026-12-22
 
+- [軟體選] 新文章｜碳盤查品類第二批 7 家上線（品類共 21 家）｜台達 SustainX、麟數據 Ln{CARBON}、匡騰 Q-Carbon、綠易 ezGHG、成創 Carbon Mate、關貿碳大師、Salesforce Net Zero Cloud，28 項逐項查證官網（https://softpick.com.tw/category/carbon-esg）
 - [軟體選] 修訂｜POS 資料更正｜開店快手營運公司改為交流資服（2026-01 起承接）、網址更新，6 篇 POS 攻略文同步改寫；Posky 改月訂閱價；iCHEF 補訂位模組計費；大麥、肚肚改正式公司名；OrderEase 註明官網對訂位說法矛盾（https://softpick.com.tw/product/ecpos）
 - [軟體選] 結構｜電子簽核與電子簽章拆成獨立品類（20 家）｜從「協作與垂直應用」拆出，28 項新矩陣逐頁查證官網；新收華苓 Agentflow、鼎新 EasyFlow、昕力 digiFlexis、蒙恬好好簽、雲想 SelfieSign、臺網 TWES、DocuSign、Adobe Acrobat Sign；富士軟片改經銷整合商定位、PowerFlow 更名 PowerBPM；舊的跨品類比較頁 301 到新品類頁（https://softpick.com.tw/category/e-approval）
 - [軟體選] 修訂｜電子簽核推薦、電子簽章、UOF vs FlowMaster、Ragic 評價四篇依新查證改寫｜更正 FlowMaster 雲端與 SSO 非標配、Vital BizForm 有公開價、點點簽新價格；協作總覽文移出簽核段（https://softpick.com.tw/guide/eform-approval-bpm）
