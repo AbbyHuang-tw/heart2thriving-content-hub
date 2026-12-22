@@ -56,7 +56,7 @@
 | 工作坊：消費者旅程地圖 | https://heart2thriving.com/user-journey-workshop/ |
 | 立即聯絡 | https://heart2thriving.com/contact/ |
 
-### 團隊 About 頁（8 頁）
+### 團隊與合作夥伴 About 頁（9 頁）
 
 所有 About 頁都採四幕式、11 區塊的版型。
 
@@ -68,6 +68,9 @@
 - 關於瀟君｜從 180 美元的公寓，到 204 個出租單位 — `/about-chiu/`
 - 關於宏維｜資安是擴張的前導建設 — `/about-albert/`
 - 關於懷慶｜把模糊需求，變成會上線的 AI — `/about-maro/`
+- 關於銘元｜連續失敗，持續創業 — `/about-xmy/`
+
+「關於我們」頁另有「合作夥伴」區塊（2026-12-22 起）：謝銘元、呂元鐘、朱皇韋、黃宏瑞，連到各自的 About 頁。
 
 ### 服務頁（8 項，`/tdtax_services/…`）
 
