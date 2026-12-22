@@ -16,6 +16,8 @@
 
 ## 2026-12-22
 
+- [erpmaster] 新文章｜AI 成本會計：Token 該進營業成本、費用還是資產？三道閘門與 ERP 月結歸屬框架（2027）｜戰場三新增財務面：用「三閘四帳」（用途、直接性、證據三道閘門）判斷 AI 耗用該進營業成本、存貨、無形資產或營業費用，對照 IFRS 15、IAS 2、IAS 38 與 IFRIC 2021 雲端議程決定，附 AI Gateway 欄位表、月結五步驟、IFRS 18 第 83 段的揭露盲點與會計師會問的四題（https://erpmaster.tw/ai-token-cost-accounting/）
+- [erpmaster] 修訂｜4 篇舊文補上連到 AI 成本會計的站內連結｜AI 代理的內控框架、IFRS 18 會計科目表重整、外部代理的存取控制、AI 進了 ERP 之後
 - [心連興] 頁面｜「關於我們」新增「合作夥伴」區塊｜放在團隊成員與客戶案例之間，收錄 4 位合作夥伴：謝銘元（艾克斯，喵宇宙創辦人，連到 xmy.tw）、呂元鐘 Max Lu（Add.one 創辦人）、朱皇韋（痞客邦 PIXNET 共同創辦人）、黃宏瑞（幻詠資訊創辦人），後三位連到各自的人物介紹頁（https://heart2thriving.com/about/）
 - [軟體選] 修訂｜CRM 四家依官網重查更正價格與定位｜Super 8 現名 InsightArk、價格已公開（免費方案、入門 NT$2,500/月）；Kufu 含 LINE 的企業版 NT$20,000/年、AI 客服另購；Ocard 官網方案無金額、拿掉查無出處的平台費與下載數；Omnichat 主平台年費詢價、移除非官網的加購模組價；產品頁與 6 篇攻略文同步（https://softpick.com.tw/guide/crm-pricing-2026）
 - [軟體選] 修訂｜CRM 推薦榜補進 Labspace SMS｜原本漏收 12 月上線的 Labspace SMS（24/28 排第 7），18 → 19 套並重排名次（https://softpick.com.tw/guide/best-crm-2026）
