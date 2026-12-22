@@ -16,6 +16,8 @@
 
 ## 2026-12-22
 
+- [軟體選] 新文章｜收錄 OmniSegment CDP（beBit TECH 微拓科技）｜電商與零售 OMO 的顧客數據平台加行銷自動化，28 項功能官網可查 19 項；三個方案依會員數分 2 萬、10 萬、20 萬級距，全部詢價；公司依經濟部登記查證，LINE 技術夥伴名單查無（https://softpick.com.tw/product/omnisegment）
+- [軟體選] 修訂｜CRM 推薦榜與價格總覽加入 OmniSegment｜推薦榜 19 → 20 套，OmniSegment 19/28 與 MAAC、iKala CDP 同分排第 15，歸在顧客數據平台組，其後名次順延；價格總覽補一列與方案級距說明（https://softpick.com.tw/guide/best-crm-2026、https://softpick.com.tw/guide/crm-pricing-2026）
 - [軟體選] 新文章｜快一點、Omnichat 完整評語上線｜依 Threads、公開 FB 社團、PTT 與 App Store 的使用者心得整理並逐則複驗；快一點近一年店家抱怨集中在尖峰當機、客服忙線與解約後 LINE 串接，Omnichat 使用者稱讚再行銷與貼標、抱怨進階需求與手機 App；兩篇都排除業務、競品與自薦留言（https://softpick.com.tw/product/kuaiyidian、https://softpick.com.tw/product/omnichat）
 - [軟體選] 新文章｜夯客、SayDou 神美完整評語上線｜依 App 商店公開評論、PTT、Threads 與公開 FB 社團的店家心得整理；夯客店家最稱讚 LINE 預約與前一天自動提醒，負評集中在改版、價格調整與開放預約時當機；神美 2026 年評論以強制更新、閃退為主；兩篇都寫明排除了員工、邀請碼與集中出現的好評（https://softpick.com.tw/product/hotcake、https://softpick.com.tw/product/saydou）
 - [心連興] 頁面｜新增人物介紹頁「關於銘元｜連續失敗，持續創業」｜喵宇宙、All in AI 商學院創辦人謝銘元（艾克斯）：法意 PHIGROUP、iFit 愛瘦身、《善敗》、2026 年與呂元鐘、朱皇韋成立株式会社佳家ホーム；數字依今周刊、商業周刊、經濟日報與本人官網，並附媒體報導清單；「關於我們」合作夥伴卡片改連到此頁（https://heart2thriving.com/about-xmy/）
