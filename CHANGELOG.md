@@ -16,6 +16,7 @@
 
 ## 2026-12-22
 
+- [軟體選] 新文章｜夯客、SayDou 神美完整評語上線｜依 App 商店公開評論、PTT、Threads 與公開 FB 社團的店家心得整理；夯客店家最稱讚 LINE 預約與前一天自動提醒，負評集中在改版、價格調整與開放預約時當機；神美 2026 年評論以強制更新、閃退為主；兩篇都寫明排除了員工、邀請碼與集中出現的好評（https://softpick.com.tw/product/hotcake、https://softpick.com.tw/product/saydou）
 - [心連興] 頁面｜新增人物介紹頁「關於銘元｜連續失敗，持續創業」｜喵宇宙、All in AI 商學院創辦人謝銘元（艾克斯）：法意 PHIGROUP、iFit 愛瘦身、《善敗》、2026 年與呂元鐘、朱皇韋成立株式会社佳家ホーム；數字依今周刊、商業周刊、經濟日報與本人官網，並附媒體報導清單；「關於我們」合作夥伴卡片改連到此頁（https://heart2thriving.com/about-xmy/）
 - [erpmaster] 新文章｜AI 成本會計：Token 該進營業成本、費用還是資產？三道閘門與 ERP 月結歸屬框架（2027）｜戰場三新增財務面：用「三閘四帳」（用途、直接性、證據三道閘門）判斷 AI 耗用該進營業成本、存貨、無形資產或營業費用，對照 IFRS 15、IAS 2、IAS 38 與 IFRIC 2021 雲端議程決定，附 AI Gateway 欄位表、月結五步驟、IFRS 18 第 83 段的揭露盲點與會計師會問的四題（https://erpmaster.tw/ai-token-cost-accounting/）
 - [erpmaster] 修訂｜4 篇舊文補上連到 AI 成本會計的站內連結｜AI 代理的內控框架、IFRS 18 會計科目表重整、外部代理的存取控制、AI 進了 ERP 之後
