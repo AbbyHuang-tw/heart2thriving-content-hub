@@ -16,6 +16,7 @@
 
 ## 2026-12-22
 
+- [軟體選] 結構｜產品頁標示「廠商已認領」｜廠商用公司網域信箱驗證並登入後，產品頁顯示「廠商已認領」，並說明廠商可更新功能、價格與回覆評價、其內容另外標示且不覆蓋平台查證；尚未認領的產品頁提供「認領此頁」入口（https://softpick.com.tw/vendor）
 - [軟體選] 結構｜新增品類「SEO 與網站健檢工具」，收錄 12 家｜涵蓋效能檢測、SEO 套件、技術爬蟲、排名追蹤四種工具：Semrush、Ahrefs、SE Ranking、Moz Pro、Rankking、SEO-RANK.TW、Evenfaster、GTmetrix、Calibre、DebugBear、Screaming Frog、Sitebulb；29 項功能逐家查證官網，含「在地化與採購」一組標出繁中介面、新台幣、統一發票、在台窗口；附 8 題常見問答（https://softpick.com.tw/category/seo-tools）
 - [軟體選] 修訂｜餐飲 POS 推薦榜與價格總覽加入 OrderEase 歐得易斯｜13 → 14 家；OrderEase 27/29 項可查，與 Eats365 同分排第 2，補點評（企業方案價格不公開、foodpanda 未支援、官網未載明含稅與否）；價格總覽補兩個價格帶與稅別、電子發票說明（https://softpick.com.tw/guide/best-restaurant-pos-2026、https://softpick.com.tw/guide/restaurant-pos-pricing-2026）
 - [軟體選] 結構｜廠商提供的價格與評價回覆在產品頁標示來源｜廠商在後台送出、經平台核可的價格更新，現在會以「廠商提供」標示並列在平台查證價格下方（不覆蓋）；廠商對評價的公開回覆附在該則評價下方，標「廠商回覆」；同時修正跨品類產品的次要品類功能表誤套廠商自評的問題（https://softpick.com.tw/about/terms）
