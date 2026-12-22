@@ -16,6 +16,7 @@
 
 ## 2026-12-22
 
+- [軟體選] 修訂｜餐飲 POS 推薦榜與價格總覽加入 OrderEase 歐得易斯｜13 → 14 家；OrderEase 27/29 項可查，與 Eats365 同分排第 2，補點評（企業方案價格不公開、foodpanda 未支援、官網未載明含稅與否）；價格總覽補兩個價格帶與稅別、電子發票說明（https://softpick.com.tw/guide/best-restaurant-pos-2026、https://softpick.com.tw/guide/restaurant-pos-pricing-2026）
 - [軟體選] 結構｜廠商提供的價格與評價回覆在產品頁標示來源｜廠商在後台送出、經平台核可的價格更新，現在會以「廠商提供」標示並列在平台查證價格下方（不覆蓋）；廠商對評價的公開回覆附在該則評價下方，標「廠商回覆」；同時修正跨品類產品的次要品類功能表誤套廠商自評的問題（https://softpick.com.tw/about/terms）
 - [軟體選] 頁面｜收錄 OrderEase 歐得易斯（餐飲 POS）｜官網逐頁查證建檔，功能歸屬以價格頁對照表為準：月費 NT$1,950／NT$2,450 兩級公開、不綁約，兩方案都內建電子發票；多分店與 Uber Eats 屬企業方案（洽詢），foodpanda 官網自承尚未支援；價格含稅與否官網未載明（https://softpick.com.tw/product/orderease）
 - [軟體選] 頁面｜收錄 PostSpace（協作・流程簽核）｜台灣企業內部電子簽核平台，依部門帶入簽核主管、依序簽或會簽、三語介面，3 人免費、10 人 NT$2,500/月；簽署人限同公司使用者，不是對外合規電子簽章，SSO 仍在開發中（https://softpick.com.tw/product/postspace）
