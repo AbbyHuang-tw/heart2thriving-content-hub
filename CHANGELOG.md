@@ -14,6 +14,10 @@
 
 ---
 
+## 2026-12-23
+
+- [軟體選] 規劃｜五個新品類 15 篇攻略文排程發布｜接在 SEO／LINE 12 篇之後，每天台北 08:00 自動發 2 篇：12/29–30 碳盤查 4 篇（時程懶人包、推薦榜、價格、選購指南）、12/31 電子簽核 2 篇（價格整理、鼎新 EasyFlow 替代方案）、1/1–2 餐廳訂位 3 篇、1/2–3 AI 會議記錄 3 篇、1/4–5 MES 3 篇（MES 是什麼、選購指南、導入費用）（https://softpick.com.tw/guide）
+
 ## 2026-12-22
 
 - [軟體選] 新文章｜碳盤查品類第二批 7 家上線（品類共 21 家）｜台達 SustainX、麟數據 Ln{CARBON}、匡騰 Q-Carbon、綠易 ezGHG、成創 Carbon Mate、關貿碳大師、Salesforce Net Zero Cloud，28 項逐項查證官網（https://softpick.com.tw/category/carbon-esg）
