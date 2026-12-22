@@ -16,7 +16,7 @@
 
 ## 2026-12-22
 
-- [心連興] 頁面｜「關於我們」新增「合作夥伴」區塊｜放在團隊成員與客戶案例之間，收錄 5 位合作夥伴：謝銘元（艾克斯，喵宇宙創辦人，連到 xmy.tw）、呂元鐘 Max Lu（Add.one 創辦人）、朱皇韋（痞客邦 PIXNET 共同創辦人）、黃宏瑞（幻詠資訊創辦人）、邱瀟君（旅美作家・南加州房地產投資人），後四位連到各自的人物介紹頁（https://heart2thriving.com/about/）
+- [心連興] 頁面｜「關於我們」新增「合作夥伴」區塊｜放在團隊成員與客戶案例之間，收錄 4 位合作夥伴：謝銘元（艾克斯，喵宇宙創辦人，連到 xmy.tw）、呂元鐘 Max Lu（Add.one 創辦人）、朱皇韋（痞客邦 PIXNET 共同創辦人）、黃宏瑞（幻詠資訊創辦人），後三位連到各自的人物介紹頁（https://heart2thriving.com/about/）
 - [軟體選] 修訂｜CRM 四家依官網重查更正價格與定位｜Super 8 現名 InsightArk、價格已公開（免費方案、入門 NT$2,500/月）；Kufu 含 LINE 的企業版 NT$20,000/年、AI 客服另購；Ocard 官網方案無金額、拿掉查無出處的平台費與下載數；Omnichat 主平台年費詢價、移除非官網的加購模組價；產品頁與 6 篇攻略文同步（https://softpick.com.tw/guide/crm-pricing-2026）
 - [軟體選] 修訂｜CRM 推薦榜補進 Labspace SMS｜原本漏收 12 月上線的 Labspace SMS（24/28 排第 7），18 → 19 套並重排名次（https://softpick.com.tw/guide/best-crm-2026）
 - [軟體選] 結構｜新增品類「LINE 官方帳號經營工具」，收錄 22 家｜涵蓋對話行銷平台、會員集點、聊天機器人、LINE 點餐、預約外掛與多渠道客服；新增 AccuNIX、OakMega、12CM Echoss VIP、BotBonnie、SOOCKER、快一點、你訂 nidin、GOSU BAR、台北數位會員管理模組、Respond.io、SleekFlow、Zendesk、Freshchat，並把 MAAC、Super 8、Omnichat、Ocard、Kufu、CHATISFY、夯客、SayDou、17FIT 同時列入；27 項功能逐家查證官網，含 LINE 技術夥伴等級與公開價格；附 8 題常見問答（https://softpick.com.tw/category/line-oa）
