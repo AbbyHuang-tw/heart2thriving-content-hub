@@ -16,6 +16,7 @@
 
 ## 2026-12-23
 
+- [軟體選] 修訂｜兩篇健身房指南補進 Smart Gym（5 套→6 套）｜選購指南的一覽表與功能表加列、新增 Smart Gym 段落；費用指南改為兩家公開價格並新增 Smart Gym 三方案說明（https://softpick.com.tw/guide/gym-management-system-guide、https://softpick.com.tw/guide/fitness-system-pricing）
 - [軟體選] 新文章｜健身場館品類新增 Smart Gym 肌智系統（品類共 5 家）｜偉雯科技的無人健身房管理系統，AI 人臉辨識門禁綁會籍、方案價格全公開，28 項依官網逐頁查證（https://softpick.com.tw/product/smartgym）
 - [軟體選] 規劃｜五個新品類 15 篇攻略文排程發布｜接在 SEO／LINE 12 篇之後，每天台北 08:00 自動發 2 篇：12/29–30 碳盤查 4 篇（時程懶人包、推薦榜、價格、選購指南）、12/31 電子簽核 2 篇（價格整理、鼎新 EasyFlow 替代方案）、1/1–2 餐廳訂位 3 篇、1/2–3 AI 會議記錄 3 篇、1/4–5 MES 3 篇（MES 是什麼、選購指南、導入費用）（https://softpick.com.tw/guide）
 
