@@ -16,6 +16,7 @@
 
 ## 2026-12-23
 
+- [軟體選] 修訂｜i-TEC ERP 補 C／E／T 三系列、電商平台串接改標加購｜依官網新增的系列選擇指南與多渠道電商自動化頁複查，ERP 推薦榜、進銷存還是 ERP、ERP 廠商地圖三篇同步修正（https://softpick.com.tw/product/itec-erp）
 - [軟體選] 修訂｜WorkCo 產品資料更正｜依官網價格頁、服務條款與排班功能頁複查：有開立電子發票可打統編、含老闆共 4 人以內基本方案永久免費、勞基法工時檢核與排班法規檢核改為標配（排班時提醒，需自行開啟）（https://softpick.com.tw/product/workco）
 - [軟體選] 修訂｜兩篇健身房指南補進 Smart Gym（5 套→6 套）｜選購指南的一覽表與功能表加列、新增 Smart Gym 段落；費用指南改為兩家公開價格並新增 Smart Gym 三方案說明（https://softpick.com.tw/guide/gym-management-system-guide、https://softpick.com.tw/guide/fitness-system-pricing）
 - [軟體選] 新文章｜健身場館品類新增 Smart Gym 肌智系統（品類共 5 家）｜偉雯科技的無人健身房管理系統，AI 人臉辨識門禁綁會籍、方案價格全公開，28 項依官網逐頁查證（https://softpick.com.tw/product/smartgym）
