@@ -14,6 +14,10 @@
 
 ---
 
+## 2026-12-30
+
+- [軟體選] 頁面｜收錄冠理 Chiangs MES 與冠理 Chiangs Cloud ERP｜隨廠商認領申請收錄冠理科技的兩個產品，MES 與 ERP 各建 28 項功能矩陣，資料依官網逐頁查證，價格為詢價制（https://softpick.com.tw/product/chiangs-mes 、https://softpick.com.tw/product/chiangs-cloud-erp）
+
 ## 2026-12-29
 
 - [軟體選] 維運｜比較頁站內連結改指向規範網址、廠商與產品圖示清掉失效請求｜品類導覽列「比一比」與指南文章內的比較頁連結一律連到主要版本；圖示來源查不到的 32 個網域改顯示文字縮寫，另 38 個網域修正後恢復顯示（https://softpick.com.tw/company）
